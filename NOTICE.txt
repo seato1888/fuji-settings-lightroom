@@ -1,0 +1,22 @@
+Bundled metadata reader
+
+ExifTool 13.66 by Phil Harvey. https://exiftool.org/
+The Mac folder contains the unmodified exiftool script, lib and README
+from Image-ExifTool-13.66.tar.gz. See mac/README and Artistic.txt.
+The Windows folder contains the official x64 package. The launcher was
+renamed from exiftool(-k).exe to exiftool.exe for command-line use.
+Keep exiftool_files alongside the launcher. The Windows package includes
+its own notices, launcher information, sources and runtime licence archive.
+See win/exiftool_files/readme_windows.txt and Licenses_Strawberry_Perl.zip.
+
+Upstream distributions and sources
+https://sourceforge.net/projects/exiftool/files/Image-ExifTool-13.66.tar.gz/download
+https://sourceforge.net/projects/exiftool/files/exiftool-13.66_64.zip/download
+https://github.com/exiftool/exiftool
+https://strawberryperl.com/
+https://oliverbetz.de/pages/Artikel/ExifTool-for-Windows
+
+SHA-256 of the original archives, checked against the publisher's list
+https://exiftool.org/checksums-13.66.txt
+be9c8de50a16c122b19737d3793db9c4b8846aaaa6443f75ad358e3b405e3acc  Image-ExifTool-13.66.tar.gz
+b9c8cefa6884698f645bca9f676596c9f06840b25261f43f32dd2b823856788c  exiftool-13.66_64.zip

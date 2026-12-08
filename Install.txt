@@ -1,0 +1,76 @@
+FUJI IN-CAMERA SETTINGS   0.4 beta
+Lightroom Classic on Mac and 64-bit Windows
+
+Turn the settings recorded in each Fujifilm RAF into an editable starting
+point. The result approximates the camera look. Support varies by camera,
+firmware and the profiles available in your version of Lightroom Classic.
+
+INSTALL ONCE
+Lightroom Classic checks its Modules folder each time it starts. Keep the
+plug-in there so it stays available. You choose when to apply it to photos.
+ExifTool is included. No separate download is normally needed.
+
+MAC
+1. Quit Lightroom Classic and double-click the ZIP to extract it.
+2. In Finder press Command + Shift + G (Go to Folder).
+3. Paste this path, including the ~, and press Return.
+
+   ~/Library/Application Support/Adobe/Lightroom/
+
+4. Open Modules. If it does not exist, create a folder named Modules.
+5. Move FujiSettings.lrplugin directly into Modules. On Mac it may look
+   like a single file. Leave it intact.
+6. Reopen Lightroom Classic.
+
+WINDOWS (64-BIT BETA)
+1. Close Lightroom Classic. Right-click the ZIP and choose Extract All.
+2. Press Windows + R, paste this path and press Enter.
+
+   %APPDATA%\Adobe\Lightroom\
+
+3. Open Modules. If it does not exist, create a folder named Modules.
+4. Move the entire extracted FujiSettings.lrplugin folder directly into
+   Modules, keeping all files and subfolders together.
+5. Reopen Lightroom Classic.
+
+CHECK THE INSTALLATION
+Open File > Plug-in Manager. Look for Fuji In-Camera Settings and enable
+it if needed. If it is missing, click Add and select FujiSettings.lrplugin
+inside Modules. You only need to do this once.
+
+The folder layout should be Modules > FujiSettings.lrplugin > Info.lua.
+An extra enclosing folder can prevent automatic discovery.
+
+UPDATING OR MOVING AN EXISTING INSTALLATION
+If the plug-in already loads from another permanent location, you can
+leave it there. To move a manually added copy, remove its old entry in
+Plug-in Manager before following the steps above. Keep one active copy.
+To update, quit Lightroom Classic, move the old plug-in outside Modules
+as a backup, put the new one in its place and reopen Lightroom Classic.
+Update any keyboard shortcut that used the old menu title.
+
+USE
+Select one or more RAF photos. Choose Library > Plug-in Extras >
+Apply Fuji Settings. Try a virtual copy first if you have existing edits.
+
+Untagged photos are processed immediately. This includes manually edited
+photos without the Fuji Settings Applied keyword. Applying the recipe can
+replace white balance, tone curves, colour and detail edits.
+
+For mixed selections, Apply New Only skips tagged photos. Apply to All
+includes them. If all selected RAFs are tagged, choose Apply Again or Cancel.
+
+In File > Plug-in Manager select Fuji In-Camera Settings to inspect the
+first three selected photos or change the optional FX Blue setting.
+Fuji Colour always uses Vibrance. Global Saturation stays untouched.
+
+COMPATIBILITY
+Bundled reader version: ExifTool 13.66.
+Mac uses system Perl. Windows includes the x64 executable and its runtime.
+Windows support is in beta and needs testing in Lightroom Classic.
+If the expanded Windows path contains a literal % or !, use a folder such
+as C:\Lightroom Plugins and add the plug-in manually in Plug-in Manager.
+
+For feedback, include your camera model, OS, Lightroom Classic version,
+film simulation and any error message. Remove private paths before sharing.
+See README.md inside the plug-in for the full mapping and limitations.
